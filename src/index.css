@@ -1,0 +1,18 @@
+@import "tailwindcss";
+
+
+html,body{
+    height: 100%;
+    width: 100%;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.btn:hover{
+    scale: 1.1;
+}
+
+.icon:hover{
+    scale: 1.5;
+    color: black;
+}
+
